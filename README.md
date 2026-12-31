@@ -1,14 +1,26 @@
-# A basic example for React Router
+# example-react-router
 
-# Install
+A basic example for React Router with server-side rendering and Express.
 
-- `pnpm install`
-- `pnpm run build`
+## Install
 
-# Run
+```bash
+pnpm install
+pnpm run build
+```
 
-- `pnpm run start`
+## Run
 
-# Verify
+```bash
+pnpm run start
+```
 
-- `pnpm run verify`
+## Verify
+
+```bash
+pnpm run verify
+```
+
+## License
+
+[MIT](LICENSE)
